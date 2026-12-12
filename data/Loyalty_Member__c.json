@@ -1,0 +1,114 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LM0"
+      },
+      "Name": "Aarav Mehta",
+      "Email__c": "aarav.mehta@example.com",
+      "Tier__c": "Bronze",
+      "Points__c": 150,
+      "Join_Date__c": "2025-12-31"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LM1"
+      },
+      "Name": "Diya Sharma",
+      "Email__c": "diya.sharma@example.com",
+      "Tier__c": "Silver",
+      "Points__c": 250,
+      "Join_Date__c": "2026-01-10"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LM2"
+      },
+      "Name": "Rohan Iyer",
+      "Email__c": "rohan.iyer@example.com",
+      "Tier__c": "Gold",
+      "Points__c": 350,
+      "Join_Date__c": "2026-01-20"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LM3"
+      },
+      "Name": "Sneha Kulkarni",
+      "Email__c": "sneha.kulkarni@example.com",
+      "Tier__c": "Platinum",
+      "Points__c": 450,
+      "Join_Date__c": "2026-01-30"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LM4"
+      },
+      "Name": "Vikram Rao",
+      "Email__c": "vikram.rao@example.com",
+      "Tier__c": "Bronze",
+      "Points__c": 550,
+      "Join_Date__c": "2026-02-09"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LM5"
+      },
+      "Name": "Priya Nair",
+      "Email__c": "priya.nair@example.com",
+      "Tier__c": "Silver",
+      "Points__c": 650,
+      "Join_Date__c": "2026-02-19"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LM6"
+      },
+      "Name": "Kabir Singh",
+      "Email__c": "kabir.singh@example.com",
+      "Tier__c": "Gold",
+      "Points__c": 750,
+      "Join_Date__c": "2026-03-01"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LM7"
+      },
+      "Name": "Ananya Das",
+      "Email__c": "ananya.das@example.com",
+      "Tier__c": "Platinum",
+      "Points__c": 850,
+      "Join_Date__c": "2026-03-11"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LM8"
+      },
+      "Name": "Arjun Patel",
+      "Email__c": "arjun.patel@example.com",
+      "Tier__c": "Bronze",
+      "Points__c": 950,
+      "Join_Date__c": "2026-03-21"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LM9"
+      },
+      "Name": "Meera Joshi",
+      "Email__c": "meera.joshi@example.com",
+      "Tier__c": "Silver",
+      "Points__c": 1050,
+      "Join_Date__c": "2026-03-31"
+    }
+  ]
+}

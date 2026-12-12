@@ -1,0 +1,264 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W0"
+      },
+      "Loyalty_Member__c": "@LM0",
+      "Product_Name__c": "NovaHome Smart Thermostat",
+      "Order_Number__c": "NH-1000",
+      "Customer_Email__c": "aarav.mehta@example.com",
+      "Purchase_Date__c": "2026-01-30",
+      "Expiry_Date__c": "2027-01-30",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W1"
+      },
+      "Loyalty_Member__c": "@LM1",
+      "Product_Name__c": "NovaHome Air Purifier",
+      "Order_Number__c": "NH-1001",
+      "Customer_Email__c": "diya.sharma@example.com",
+      "Purchase_Date__c": "2026-02-11",
+      "Expiry_Date__c": "2027-02-11",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W2"
+      },
+      "Loyalty_Member__c": "@LM2",
+      "Product_Name__c": "NovaHome Robot Vacuum",
+      "Order_Number__c": "NH-1002",
+      "Customer_Email__c": "rohan.iyer@example.com",
+      "Purchase_Date__c": "2026-02-23",
+      "Expiry_Date__c": "2027-02-23",
+      "Status__c": "Expired"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W3"
+      },
+      "Loyalty_Member__c": "@LM3",
+      "Product_Name__c": "NovaHome Video Doorbell",
+      "Order_Number__c": "NH-1003",
+      "Customer_Email__c": "sneha.kulkarni@example.com",
+      "Purchase_Date__c": "2026-03-07",
+      "Expiry_Date__c": "2027-03-07",
+      "Status__c": "Claimed"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W4"
+      },
+      "Loyalty_Member__c": "@LM4",
+      "Product_Name__c": "NovaHome Smart Lock",
+      "Order_Number__c": "NH-1004",
+      "Customer_Email__c": "vikram.rao@example.com",
+      "Purchase_Date__c": "2026-03-19",
+      "Expiry_Date__c": "2027-03-19",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W5"
+      },
+      "Loyalty_Member__c": "@LM5",
+      "Product_Name__c": "NovaHome Smart Thermostat",
+      "Order_Number__c": "NH-1005",
+      "Customer_Email__c": "priya.nair@example.com",
+      "Purchase_Date__c": "2026-03-31",
+      "Expiry_Date__c": "2027-03-31",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W6"
+      },
+      "Loyalty_Member__c": "@LM6",
+      "Product_Name__c": "NovaHome Air Purifier",
+      "Order_Number__c": "NH-1006",
+      "Customer_Email__c": "kabir.singh@example.com",
+      "Purchase_Date__c": "2026-04-12",
+      "Expiry_Date__c": "2027-04-12",
+      "Status__c": "Expired"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W7"
+      },
+      "Loyalty_Member__c": "@LM7",
+      "Product_Name__c": "NovaHome Robot Vacuum",
+      "Order_Number__c": "NH-1007",
+      "Customer_Email__c": "ananya.das@example.com",
+      "Purchase_Date__c": "2026-04-24",
+      "Expiry_Date__c": "2027-04-24",
+      "Status__c": "Claimed"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W8"
+      },
+      "Loyalty_Member__c": "@LM8",
+      "Product_Name__c": "NovaHome Video Doorbell",
+      "Order_Number__c": "NH-1008",
+      "Customer_Email__c": "arjun.patel@example.com",
+      "Purchase_Date__c": "2026-05-06",
+      "Expiry_Date__c": "2027-05-06",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W9"
+      },
+      "Loyalty_Member__c": "@LM9",
+      "Product_Name__c": "NovaHome Smart Lock",
+      "Order_Number__c": "NH-1009",
+      "Customer_Email__c": "meera.joshi@example.com",
+      "Purchase_Date__c": "2026-05-18",
+      "Expiry_Date__c": "2027-05-18",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W10"
+      },
+      "Loyalty_Member__c": "@LM0",
+      "Product_Name__c": "NovaHome Smart Thermostat",
+      "Order_Number__c": "NH-1010",
+      "Customer_Email__c": "aarav.mehta@example.com",
+      "Purchase_Date__c": "2026-05-30",
+      "Expiry_Date__c": "2027-05-30",
+      "Status__c": "Expired"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W11"
+      },
+      "Loyalty_Member__c": "@LM1",
+      "Product_Name__c": "NovaHome Air Purifier",
+      "Order_Number__c": "NH-1011",
+      "Customer_Email__c": "diya.sharma@example.com",
+      "Purchase_Date__c": "2026-06-11",
+      "Expiry_Date__c": "2027-06-11",
+      "Status__c": "Claimed"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W12"
+      },
+      "Loyalty_Member__c": "@LM2",
+      "Product_Name__c": "NovaHome Robot Vacuum",
+      "Order_Number__c": "NH-1012",
+      "Customer_Email__c": "rohan.iyer@example.com",
+      "Purchase_Date__c": "2026-06-23",
+      "Expiry_Date__c": "2027-06-23",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W13"
+      },
+      "Loyalty_Member__c": "@LM3",
+      "Product_Name__c": "NovaHome Video Doorbell",
+      "Order_Number__c": "NH-1013",
+      "Customer_Email__c": "sneha.kulkarni@example.com",
+      "Purchase_Date__c": "2026-07-05",
+      "Expiry_Date__c": "2027-07-05",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W14"
+      },
+      "Loyalty_Member__c": "@LM4",
+      "Product_Name__c": "NovaHome Smart Lock",
+      "Order_Number__c": "NH-1014",
+      "Customer_Email__c": "vikram.rao@example.com",
+      "Purchase_Date__c": "2026-07-17",
+      "Expiry_Date__c": "2027-07-17",
+      "Status__c": "Expired"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W15"
+      },
+      "Loyalty_Member__c": "@LM5",
+      "Product_Name__c": "NovaHome Smart Thermostat",
+      "Order_Number__c": "NH-1015",
+      "Customer_Email__c": "priya.nair@example.com",
+      "Purchase_Date__c": "2026-07-29",
+      "Expiry_Date__c": "2027-07-29",
+      "Status__c": "Claimed"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W16"
+      },
+      "Loyalty_Member__c": "@LM6",
+      "Product_Name__c": "NovaHome Air Purifier",
+      "Order_Number__c": "NH-1016",
+      "Customer_Email__c": "kabir.singh@example.com",
+      "Purchase_Date__c": "2026-08-10",
+      "Expiry_Date__c": "2027-08-10",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W17"
+      },
+      "Loyalty_Member__c": "@LM7",
+      "Product_Name__c": "NovaHome Robot Vacuum",
+      "Order_Number__c": "NH-1017",
+      "Customer_Email__c": "ananya.das@example.com",
+      "Purchase_Date__c": "2026-08-22",
+      "Expiry_Date__c": "2027-08-22",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W18"
+      },
+      "Loyalty_Member__c": "@LM8",
+      "Product_Name__c": "NovaHome Video Doorbell",
+      "Order_Number__c": "NH-1018",
+      "Customer_Email__c": "arjun.patel@example.com",
+      "Purchase_Date__c": "2026-09-03",
+      "Expiry_Date__c": "2027-09-03",
+      "Status__c": "Expired"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W19"
+      },
+      "Loyalty_Member__c": "@LM9",
+      "Product_Name__c": "NovaHome Smart Lock",
+      "Order_Number__c": "NH-1019",
+      "Customer_Email__c": "meera.joshi@example.com",
+      "Purchase_Date__c": "2026-09-15",
+      "Expiry_Date__c": "2027-09-15",
+      "Status__c": "Claimed"
+    }
+  ]
+}

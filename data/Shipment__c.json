@@ -1,0 +1,264 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S0"
+      },
+      "Loyalty_Member__c": "@LM0",
+      "Order_Number__c": "NH-1000",
+      "Customer_Email__c": "aarav.mehta@example.com",
+      "Carrier__c": "BlueDart",
+      "Tracking_Number__c": "TRK100000",
+      "Status__c": "Processing",
+      "ETA__c": "2026-07-23"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S1"
+      },
+      "Loyalty_Member__c": "@LM3",
+      "Order_Number__c": "NH-1001",
+      "Customer_Email__c": "sneha.kulkarni@example.com",
+      "Carrier__c": "Delhivery",
+      "Tracking_Number__c": "TRK100007",
+      "Status__c": "Shipped",
+      "ETA__c": "2026-07-28"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S2"
+      },
+      "Loyalty_Member__c": "@LM6",
+      "Order_Number__c": "NH-1002",
+      "Customer_Email__c": "kabir.singh@example.com",
+      "Carrier__c": "DTDC",
+      "Tracking_Number__c": "TRK100014",
+      "Status__c": "Out for Delivery",
+      "ETA__c": "2026-08-02"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S3"
+      },
+      "Loyalty_Member__c": "@LM9",
+      "Order_Number__c": "NH-1003",
+      "Customer_Email__c": "meera.joshi@example.com",
+      "Carrier__c": "Ecom Express",
+      "Tracking_Number__c": "TRK100021",
+      "Status__c": "Delivered",
+      "ETA__c": "2026-08-07"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S4"
+      },
+      "Loyalty_Member__c": "@LM2",
+      "Order_Number__c": "NH-1004",
+      "Customer_Email__c": "rohan.iyer@example.com",
+      "Carrier__c": "BlueDart",
+      "Tracking_Number__c": "TRK100028",
+      "Status__c": "Delayed",
+      "ETA__c": "2026-08-12"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S5"
+      },
+      "Loyalty_Member__c": "@LM5",
+      "Order_Number__c": "NH-1005",
+      "Customer_Email__c": "priya.nair@example.com",
+      "Carrier__c": "Delhivery",
+      "Tracking_Number__c": "TRK100035",
+      "Status__c": "Processing",
+      "ETA__c": "2026-08-17"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S6"
+      },
+      "Loyalty_Member__c": "@LM8",
+      "Order_Number__c": "NH-1006",
+      "Customer_Email__c": "arjun.patel@example.com",
+      "Carrier__c": "DTDC",
+      "Tracking_Number__c": "TRK100042",
+      "Status__c": "Shipped",
+      "ETA__c": "2026-08-22"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S7"
+      },
+      "Loyalty_Member__c": "@LM1",
+      "Order_Number__c": "NH-1007",
+      "Customer_Email__c": "diya.sharma@example.com",
+      "Carrier__c": "Ecom Express",
+      "Tracking_Number__c": "TRK100049",
+      "Status__c": "Out for Delivery",
+      "ETA__c": "2026-08-27"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S8"
+      },
+      "Loyalty_Member__c": "@LM4",
+      "Order_Number__c": "NH-1008",
+      "Customer_Email__c": "vikram.rao@example.com",
+      "Carrier__c": "BlueDart",
+      "Tracking_Number__c": "TRK100056",
+      "Status__c": "Delivered",
+      "ETA__c": "2026-09-01"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S9"
+      },
+      "Loyalty_Member__c": "@LM7",
+      "Order_Number__c": "NH-1009",
+      "Customer_Email__c": "ananya.das@example.com",
+      "Carrier__c": "Delhivery",
+      "Tracking_Number__c": "TRK100063",
+      "Status__c": "Delayed",
+      "ETA__c": "2026-09-06"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S10"
+      },
+      "Loyalty_Member__c": "@LM0",
+      "Order_Number__c": "NH-1010",
+      "Customer_Email__c": "aarav.mehta@example.com",
+      "Carrier__c": "DTDC",
+      "Tracking_Number__c": "TRK100070",
+      "Status__c": "Processing",
+      "ETA__c": "2026-09-11"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S11"
+      },
+      "Loyalty_Member__c": "@LM3",
+      "Order_Number__c": "NH-1011",
+      "Customer_Email__c": "sneha.kulkarni@example.com",
+      "Carrier__c": "Ecom Express",
+      "Tracking_Number__c": "TRK100077",
+      "Status__c": "Shipped",
+      "ETA__c": "2026-09-16"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S12"
+      },
+      "Loyalty_Member__c": "@LM6",
+      "Order_Number__c": "NH-1012",
+      "Customer_Email__c": "kabir.singh@example.com",
+      "Carrier__c": "BlueDart",
+      "Tracking_Number__c": "TRK100084",
+      "Status__c": "Out for Delivery",
+      "ETA__c": "2026-09-21"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S13"
+      },
+      "Loyalty_Member__c": "@LM9",
+      "Order_Number__c": "NH-1013",
+      "Customer_Email__c": "meera.joshi@example.com",
+      "Carrier__c": "Delhivery",
+      "Tracking_Number__c": "TRK100091",
+      "Status__c": "Delivered",
+      "ETA__c": "2026-09-26"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S14"
+      },
+      "Loyalty_Member__c": "@LM2",
+      "Order_Number__c": "NH-1014",
+      "Customer_Email__c": "rohan.iyer@example.com",
+      "Carrier__c": "DTDC",
+      "Tracking_Number__c": "TRK100098",
+      "Status__c": "Delayed",
+      "ETA__c": "2026-10-01"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S15"
+      },
+      "Loyalty_Member__c": "@LM5",
+      "Order_Number__c": "NH-1015",
+      "Customer_Email__c": "priya.nair@example.com",
+      "Carrier__c": "Ecom Express",
+      "Tracking_Number__c": "TRK100105",
+      "Status__c": "Processing",
+      "ETA__c": "2026-10-06"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S16"
+      },
+      "Loyalty_Member__c": "@LM8",
+      "Order_Number__c": "NH-1016",
+      "Customer_Email__c": "arjun.patel@example.com",
+      "Carrier__c": "BlueDart",
+      "Tracking_Number__c": "TRK100112",
+      "Status__c": "Shipped",
+      "ETA__c": "2026-10-11"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S17"
+      },
+      "Loyalty_Member__c": "@LM1",
+      "Order_Number__c": "NH-1017",
+      "Customer_Email__c": "diya.sharma@example.com",
+      "Carrier__c": "Delhivery",
+      "Tracking_Number__c": "TRK100119",
+      "Status__c": "Out for Delivery",
+      "ETA__c": "2026-10-16"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S18"
+      },
+      "Loyalty_Member__c": "@LM4",
+      "Order_Number__c": "NH-1018",
+      "Customer_Email__c": "vikram.rao@example.com",
+      "Carrier__c": "DTDC",
+      "Tracking_Number__c": "TRK100126",
+      "Status__c": "Delivered",
+      "ETA__c": "2026-10-21"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "S19"
+      },
+      "Loyalty_Member__c": "@LM7",
+      "Order_Number__c": "NH-1019",
+      "Customer_Email__c": "ananya.das@example.com",
+      "Carrier__c": "Ecom Express",
+      "Tracking_Number__c": "TRK100133",
+      "Status__c": "Delayed",
+      "ETA__c": "2026-10-26"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "sobject": "Loyalty_Member__c",
+    "saveRefs": true,
+    "resolveRefs": false,
+    "files": [
+      "Loyalty_Member__c.json"
+    ]
+  },
+  {
+    "sobject": "Warranty__c",
+    "saveRefs": false,
+    "resolveRefs": true,
+    "files": [
+      "Warranty__c.json"
+    ]
+  },
+  {
+    "sobject": "Shipment__c",
+    "saveRefs": false,
+    "resolveRefs": true,
+    "files": [
+      "Shipment__c.json"
+    ]
+  }
+]
