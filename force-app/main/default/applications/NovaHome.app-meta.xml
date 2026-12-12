@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>NovaHome</label>
+    <description>NovaHome training app: warranties, shipments, loyalty members</description>
+    <navType>Standard</navType>
+    <uiType>Lightning</uiType>
+    <formFactors>Large</formFactors>
+    <tabs>Warranty__c</tabs>
+    <tabs>Shipment__c</tabs>
+    <tabs>Loyalty_Member__c</tabs>
+</CustomApplication>

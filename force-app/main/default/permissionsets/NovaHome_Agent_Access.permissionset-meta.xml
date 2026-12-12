@@ -3,6 +3,10 @@
     <description>Least-privilege access to NovaHome objects for agents and test users</description>
     <hasActivationRequired>false</hasActivationRequired>
     <label>NovaHome Agent Access</label>
+    <applicationVisibilities>
+        <application>NovaHome</application>
+        <visible>true</visible>
+    </applicationVisibilities>
     <fieldPermissions>
         <editable>true</editable>
         <field>Loyalty_Member__c.Email__c</field>
@@ -120,4 +124,16 @@
         <object>Shipment__c</object>
         <viewAllRecords>false</viewAllRecords>
     </objectPermissions>
+    <tabSettings>
+        <tab>Warranty__c</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+    <tabSettings>
+        <tab>Shipment__c</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+    <tabSettings>
+        <tab>Loyalty_Member__c</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
 </PermissionSet>
