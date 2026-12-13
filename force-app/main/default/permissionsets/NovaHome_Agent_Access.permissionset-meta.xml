@@ -7,6 +7,18 @@
         <application>NovaHome</application>
         <visible>true</visible>
     </applicationVisibilities>
+    <classAccesses>
+        <apexClass>WarrantyEligibilityService</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <flowAccesses>
+        <enabled>true</enabled>
+        <flow>Get_Order_Status</flow>
+    </flowAccesses>
+    <flowAccesses>
+        <enabled>true</enabled>
+        <flow>Get_Store_Hours</flow>
+    </flowAccesses>
     <fieldPermissions>
         <editable>true</editable>
         <field>Loyalty_Member__c.Email__c</field>
