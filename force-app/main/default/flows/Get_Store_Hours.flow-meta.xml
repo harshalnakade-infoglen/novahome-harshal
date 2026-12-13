@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Set_Store_Hours</name>
+        <label>Set Store Hours</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>storeHours</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>NovaHome stores are open Monday to Saturday 9am to 7pm, and Sunday 10am to 4pm.</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <description>Returns NovaHome store opening hours as text. Use when a customer asks when stores open, close, or what the hours are.</description>
+    <environments>Default</environments>
+    <interviewLabel>Get Store Hours {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Get Store Hours</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Set_Store_Hours</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>dayOfWeek</name>
+        <dataType>String</dataType>
+        <description>Optional day of the week the customer asks about.</description>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>storeHours</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+</Flow>
